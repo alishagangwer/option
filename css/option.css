@@ -1,0 +1,245 @@
+/* =========================
+   Funky 70s CSS Option Theme
+   ========================= */
+
+/* 1. Font + Root Colors */
+@font-face {
+  font-family: "Groovy70s";
+  src: url("https://fonts.gstatic.com/s/raleway/v28/1Ptug8zYS_SKggPNyC0ISg.woff2") format("woff2");
+  font-display: swap;
+}
+
+:root {
+  --bg: #FDF5E6;
+  --ink: #3C2A21;
+  --brand: #E97451;
+  --brand-ink: #B84A29;
+  --accent: #F4D06F;
+  --aqua: #4FB0AE;
+  --plum: #7E5A9B;
+  --shadow: rgba(60, 42, 33, 0.25);
+  --soft: rgba(0,0,0,.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  font-family: "Raleway", system-ui, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  background:
+    url("../images/texture.png") repeat,
+    radial-gradient(circle at top left, #FDE9C9 0%, #FDF5E6 100%);
+}
+
+/* =========================
+   2. Cover Page
+   ========================= */
+.cover {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(233,116,81,0.25), rgba(244,208,111,0.35));
+}
+
+.cover-card {
+  background: #fff8ed;
+  padding: 2rem;
+  border-radius: 16px;
+  max-width: 900px;
+  width: min(90%, 900px);
+  box-shadow: 0 12px 30px var(--shadow);
+  border: 2px solid var(--accent);
+}
+
+h1, h2 {
+  font-family: "Groovy70s", Georgia, serif;
+  color: var(--brand-ink);
+  letter-spacing: 1px;
+  text-shadow: 1px 1px var(--accent);
+}
+
+p, li {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* =========================
+   3. Buttons + Links
+   ========================= */
+.button {
+  display: inline-block;
+  padding: .6rem 1rem;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(90deg, var(--brand), var(--plum));
+  box-shadow: 0 6px 12px var(--shadow);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(60,42,33,0.4);
+}
+
+/* =========================
+   4. Hero Section
+   ========================= */
+.hero {
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: white;
+  background-image:
+    linear-gradient(to bottom, rgba(60,42,33,0.4), rgba(184,74,41,0.6)),
+    url("../images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* High-Res swap */
+@media (min-resolution: 2dppx) {
+  .hero {
+    background-image:
+      linear-gradient(to bottom, rgba(60,42,33,0.4), rgba(184,74,41,0.6)),
+      url("../images/hero@2x.jpg");
+  }
+}
+
+.hero-inner h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  text-shadow: 2px 2px 3px rgba(0,0,0,0.4);
+}
+.kicker { color: var(--accent); font-weight: bold; }
+
+/* =========================
+   5. Navigation
+   ========================= */
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  background: var(--brand);
+  padding: .8rem;
+}
+.site-nav a {
+  text-decoration: none;
+  color: white;
+  background: rgba(255,255,255,0.15);
+  padding: .5rem 1rem;
+  border-radius: 30px;
+}
+.site-nav a:hover {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+/* =========================
+   6. Cards + Attribute Selectors
+   ========================= */
+.cards {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.card {
+  background: #fffdf7;
+  border: 2px solid var(--accent);
+  border-radius: 14px;
+  box-shadow: 0 6px 14px var(--shadow);
+  padding: 1rem 1.2rem;
+}
+.card h2 { color: var(--plum); }
+.card p:last-child { margin-bottom: 0; }
+
+.badge {
+  display: inline-block;
+  font-size: .8rem;
+  padding: .3rem .7rem;
+  border-radius: 999px;
+  color: #fff;
+  margin-bottom: .5rem;
+}
+.badge[data-level^="pro"] { background: var(--aqua); }
+.badge[data-level$="plus"] { background: var(--plum); }
+.badge[data-level="basic"] { background: var(--brand); }
+
+/* =========================
+   7. Multi-Column Layout
+   ========================= */
+.multi-col {
+  column-count: 2;
+  column-gap: 2rem;
+}
+@media (max-width: 700px) { .multi-col { column-count: 1; } }
+
+.float {
+  float: right;
+  width: 220px;
+  margin: .3rem 0 .8rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px var(--shadow);
+}
+
+/* =========================
+   8. Horizontal Scroll
+   ========================= */
+.h-scroll {
+  display: inline-flex;
+  gap: .6rem;
+  overflow-x: auto;
+  padding: .6rem;
+  border-radius: 14px;
+  background: #fffdf7;
+  border: 2px dashed var(--plum);
+}
+.pill {
+  flex: 0 0 auto;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--accent);
+  padding: .5rem .9rem;
+  border-radius: 20px;
+  font-weight: 600;
+}
+.pill[data-type="food"] { background: var(--aqua); }
+.pill[data-type="trail"] { background: var(--brand); }
+.pill[data-type="stop"] { background: var(--plum); }
+.pill:hover { filter: brightness(1.1); }
+
+/* =========================
+   9. Gallery + Filters
+   ========================= */
+.gallery .grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: .75rem;
+  padding: 0;
+}
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+  filter: sepia(0.2) saturate(1.1);
+  transition: filter .2s ease, transform .2s ease;
+}
+.gallery img:hover {
+  filter: sepia(0.4) hue-rotate(10deg) brightness(1.05);
+  transform: scale(1.03);
+}
+
+/* =========================
+   10. Footer
+   ========================= */
+.site-footer {
+  background: var(--brand-ink);
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+.site-footer a { color: var(--accent); text-decoration: none; }

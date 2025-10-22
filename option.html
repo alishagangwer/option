@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Option – CSS Assignment | Alisha Thompson</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="css/option.css" rel="stylesheet">
+</head>
+<body class="cover">
+  <main class="cover-card">
+    <h1>CSS Option – Assignment Cover Page</h1>
+    <p><strong>Student:</strong> Alisha Thompson</p>
+    <p><strong>Option chosen:</strong> CSS Option</p>
+    <p>This project uses valid HTML5 and CSS3 and demonstrates at least six categories from chapters 6–7 of the Frain book (3rd ed.). The live site is linked below. All files are inside the <code>option</code> directory.</p>
+
+    <h2>Exactly what I used and where</h2>
+    <ol>
+      <li><strong>Multi-column layout:</strong> See <code>#columns</code> section on <code>index.html</code> (CSS selector <code>.multi-col</code> sets <code>column-count</code>).</li>
+      <li><strong>Horizontal scrolling:</strong> See <code>#hscroll</code> gallery on <code>index.html</code> (CSS <code>.h-scroll</code> uses <code>overflow-x: auto</code> and <code>display: inline-flex</code>). Tested on phone.</li>
+      <li><strong>Attribute selectors:</strong> See badges in <code>#features</code> on <code>index.html</code> that use <code>data-level</code> (CSS selectors like <code>[data-level^="pro"]</code> and <code>[data-level$="plus"]</code>).</li>
+      <li><strong>Structural pseudo-classes:</strong> Lists and cards on <code>index.html</code> use <code>:nth-child()</code>, <code>:last-child</code>, and <code>:not()</code> for spacing and accents.</li>
+      <li><strong>@font-face:</strong> Custom heading font declared in <code>css/option.css</code> with <code>@font-face</code> and applied to <code>h1, h2</code>.</li>
+      <li><strong>Alpha transparency:</strong> Hero overlay and badges use <code>rgba()</code> and <code>hsla()</code> colors for semi-transparent backgrounds.</li>
+      <li><strong>Text and box shadows:</strong> Cards, headings, and buttons on <code>index.html</code> use <code>text-shadow</code> and <code>box-shadow</code>.</li>
+      <li><strong>Linear gradients + multiple backgrounds:</strong> The hero section combines a linear gradient and an image in a single <code>background-image</code> declaration.</li>
+      <li><strong>High-resolution image swap via media query:</strong> <code>@media (min-resolution: 2dppx)</code> swaps in <code>hero@2x.jpg</code> for retina/high-res screens.</li>
+      <li><strong>CSS filters:</strong> Gallery images use <code>filter</code> on hover for subtle enhancement.</li>
+    </ol>
+
+    <p><a class="button" href="index.html">Go to the site home page</a></p>
+
+    <h2>Validation</h2>
+    <p>I validated HTML and CSS, fixed any errors, and saved screenshots of the successful results in <code>screenshots/</code>.</p>
+  </main>
+</body>
+</html>

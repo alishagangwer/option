@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, intial-scale=1">
+  <title>Appalachian Fall Guide | By Alisha Thompson</title>
+  <link href="css/option.css" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Appalachian Fall Guide</h1>
+      <p class="kicker">By Alisha Thompson</p>
+      <a href="#features" class="button">Explore</a>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    <a href="#features">Features</a>
+    <a href="#columns">Multi-Column</a>
+    <a href="#hscroll">Horizontal Scroll</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+
+  <main class="container">
+    <section id="features" class="cards">
+      <article class="card">
+        <h2>Leaf-Peeping Routes</h2>
+        <p class="badge" data-level="pro-plus">Pro Plus Guide</p>
+        <p>Find quiet overlooks and winding roads with peak color. These routes prioritize easy parking and sunset views.</p>
+      </article>
+      <article class="card">
+        <h2>Local Harvest Bites</h2>
+        <p class="badge" data-level="basic">Basic</p>
+        <p>From cider to skillet cornbread, sample autumn plates at farm stands and diners across the valley.</p>
+      </article>
+      <article class="card">
+        <h2>Family-Friendly Stops</h2>
+        <p class="badge" data-level="pro">Pro</p>
+        <p>Pumpkin patches, short trails, and picnic spots with room to run and plenty of photo ops.</p>
+      </article>
+    </section>
+
+    <section id="columns" class="section">
+      <h2>What to Pack</h2>
+      <img class="float" src="images/column-img.jpg" alt="Wool blanket and thermos">
+      <div class="multi-col">
+        <p>Layers make fall days comfortable. Start with a breathable base, add a warm mid layer, and finish with a windproof shell.</p>
+        <p>Bring a blanket for overlooks, a thermos for hot tea, and a flashlight for post-sunset walks back to the car.</p>
+        <p>A printed map helps when mountain service is spotty. Pack snacks, a first-aid kit, and a small trash bag to leave no trace.</p>
+        <p>Camera settings change with light. If you are shooting action, raise shutter speed and bump ISO as dusk approaches.</p>
+      </div>
+    </section>
+
+    <section id="hscroll" class="section">
+      <h2>Quick Stops (Swipe Sideways)</h2>
+      <div class="h-scroll">
+        <a class="pill" href="https://example.com/overlook" data-type="stop">Bald Knob Overlook</a>
+        <a class="pill" href="https://example.com/farm" data-type="food">Mountain View Farm</a>
+        <a class="pill" href="https://example.com/trail" data-type="trail">Hollow Ridge Trail</a>
+        <a class="pill" href="https://example.com/market" data-type="food-plus">Saturday Market</a>
+        <a class="pill" href="https://example.com/bridge" data-type="stop">Old Railway Bridge</a>
+      </div>
+      <p class="note">This list scrolls horizontally on mobile. Try swiping.</p>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <h2>Photo Gallery</h2>
+      <ul class="grid">
+        <li><img src="images/g1.jpg" alt="Golden trees"></li>
+        <li><img src="images/g2.jpg" alt="Mountain overlook"></li>
+        <li><img src="images/g3.jpg" alt="Farm stand apples"></li>
+        <li><img src="images/g4.jpg" alt="Creek with leaves"></li>
+        <li><img src="images/g5.jpg" alt="Country road"></li>
+        <li><img src="images/g6.jpg" alt="Evening sky"></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Alisha Thompson. Built for the CSS Option assignment.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
